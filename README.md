@@ -140,8 +140,8 @@ Chinese learning platform with HSK-based vocabulary & grammar plus real daily-li
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.shion.dev/api?username=ansawan&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d0d0d&title_color=E11D2E&icon_color=E11D2E&text_color=ffffff&border_color=E11D2E" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ansawan&layout=compact&bg_color=0d0d0d&title_color=E11D2E&text_color=ffffff&border_color=E11D2E" alt="Top languages" />
+<img height="165" src="./assets/stats.svg" alt="GitHub stats" />
+<img height="165" src="./assets/top-langs.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=ansawan&background=0d0d0d&border=E11D2E&ring=E11D2E&fire=E11D2E&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=E11D2E&sideLabels=ffffff&dates=aaaaaa" alt="GitHub streak" />
 
